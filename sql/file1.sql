@@ -1,0 +1,18 @@
+create database cadastro;
+
+show databases;
+
+use cadastro;
+
+create table pessoas(
+nome varchar(20),
+idade tinyint,
+sexo char(1),
+peso float,
+altura float,
+nacionalidade varchar(20)
+);
+
+show tables;
+
+describe pessoas;
